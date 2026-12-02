@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Para Danna 💖</title>
     <!-- Fuentes bonitas de Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Fredoka:wght@500;700&family=Quicksand:wght@500;700&display=swap" r
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Fredoka:wght@500;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
     
     <style>
         /* Configuración general y fondo rosa */
@@ -19,7 +19,6 @@
             position: relative;
         }
 
-
         /* Contenedor del fondo decorativo (Corazones y Kuromis) */
         .decoracion-fondo {
             position: fixed;
@@ -32,19 +31,16 @@
             overflow: hidden;
         }
 
-
         .elemento-flotante {
             position: absolute;
             opacity: 0.85;
             animation: flotar 6s ease-in-out infinite;
         }
 
-
         .corazon {
             font-size: 28px;
             color: #ff4d88;
         }
-
 
         .kuromi {
             width: 62px;
@@ -53,12 +49,10 @@
             filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.15));
         }
 
-
         @keyframes flotar {
             0%, 100% { transform: translateY(0px) rotate(0deg); }
             50% { transform: translateY(-15px) rotate(8deg); }
         }
-
 
         /* Contenedor principal de la carta */
         .carta {
@@ -74,7 +68,6 @@
             text-align: center;
         }
 
-
         /* Título Principal */
         .titulo-principal {
             font-family: 'Fredoka', sans-serif;
@@ -85,7 +78,6 @@
             text-transform: uppercase;
             letter-spacing: 1px;
         }
-
 
         /* Texto de la carta */
         .mensaje {
@@ -100,7 +92,6 @@
             box-shadow: 0 5px 15px rgba(0,0,0,0.03);
         }
 
-
         /* Subtítulo de la galería */
         .subtitulo-momentos {
             font-family: 'Fredoka', sans-serif;
@@ -110,7 +101,6 @@
             text-shadow: 1px 1px 0px #e1bee7;
         }
 
-
         /* Galería de fotos */
         .galeria {
             display: grid;
@@ -118,7 +108,6 @@
             gap: 20px;
             margin-bottom: 45px;
         }
-
 
         .foto-marco {
             background: white;
@@ -129,11 +118,9 @@
             transition: transform 0.3s ease;
         }
 
-
         .foto-marco:hover {
             transform: scale(1.05) rotate(2deg);
         }
-
 
         .foto-marco img {
             width: 100%;
@@ -142,7 +129,6 @@
             border-radius: 8px;
             display: block;
         }
-
 
         /* Título final con letras de colores */
         .titulo-final {
@@ -159,7 +145,6 @@
             filter: drop-shadow(1px 2px 1px rgba(0,0,0,0.15));
         }
 
-
         /* Ajuste para celulares */
         @media (max-width: 600px) {
             .titulo-principal { font-size: 1.9em; }
@@ -169,7 +154,6 @@
     </style>
 </head>
 <body>
-
 
     <!-- Decoración de fondo: Corazones y Kuromis repartidos -->
     <div class="decoracion-fondo">
@@ -183,7 +167,6 @@
         <span class="elemento-flotante corazon" style="top: 25%; left: 92%;">💖</span>
         <span class="elemento-flotante corazon" style="top: 65%; left: 90%;">💕</span>
 
-
         <!-- Imágenes pequeñas de Kuromi -->
         <img alt="Kuromi" class="elemento-flotante kuromi" style="top: 8%; right: 12%; animation-delay: 0.8s;">
         <img alt="Kuromi" class="elemento-flotante kuromi" style="top: 22%; left: 6%; animation-delay: 1.8s;">
@@ -193,20 +176,16 @@
         <img alt="Kuromi" class="elemento-flotante kuromi" style="top: 90%; left: 10%; animation-delay: 2.7s;">
     </div>
 
-
     <!-- Contenido de la Carta -->
     <div class="carta">
         
         <h1 class="titulo-principal">✨ La mejor persona que conocí: Danna ✨</h1>
 
-
         <div class="mensaje">
-            Tuve una gran suerte de haberte conocido. Eres una persona muy especial, eres una entre billones, no quedan personas como tú. Así tal cual com
+            Tuve una gran suerte de haberte conocido. Eres una persona muy especial, eres una entre billones, no quedan personas como tú. Así tal cual como eres sos perfecta, no hace falta que cambies casi nada de ti. Me haces olvidar todos los problemas cuando estoy contigo, me haces reír, el tiempo que paso contigo se pasa rapidísimo. Te quiero, eres la mejor persona que conozco, la mejor amiga que he tenido y todo. Eres lo mejor y siempre me tendrás para lo que sea, somos inseparables. 💜🖤
         </div>
 
-
         <h2 class="subtitulo-momentos">📸 Los mejores momentos que tenemos grabados 📸</h2>
-
 
         <!-- Galería con tus fotos -->
         <div class="galeria">
@@ -221,15 +200,12 @@
             <div class="foto-marco"><img data-foto="foto9" alt="Momento 9"></div>
         </div>
 
-
         <div class="titulo-final">
             Te quiero mucho, que nunca se te olvide.<br>
             De tu gran mejor amigo, Hugo 💫
         </div>
 
-
     </div>
-
 
     <script>
         function cargarConExtensiones(img, nombreBase, extensiones) {
@@ -243,20 +219,16 @@
             intentar();
         }
 
-
         const extensionesPosibles = ['.jpg', '.jpeg', '.png', '.JPG', '.JPEG', '.PNG'];
-
 
         document.querySelectorAll('.galeria img[data-foto]').forEach(img => {
             cargarConExtensiones(img, img.getAttribute('data-foto'), extensionesPosibles);
         });
 
-
         document.querySelectorAll('img.kuromi').forEach(img => {
             cargarConExtensiones(img, 'kuromi_flotante', extensionesPosibles);
         });
     </script>
-
 
 </body>
 </html>
